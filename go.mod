@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/aws/aws-sdk-go-v2 v1.48.0
 	github.com/aws/aws-sdk-go-v2/config v1.33.21
-	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.76.0
+	github.com/aws/aws-sdk-go-v2/service/cloudfront v1.77.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.53.0
 	github.com/compliance-framework/agent v0.9.6
 	github.com/hashicorp/go-hclog v1.6.3
