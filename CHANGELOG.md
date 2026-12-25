@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.4](https://github.com/compliance-framework/plugin-aws-cloudfront/compare/v0.1.3...v0.1.4) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#45](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/45)) ([c08d982](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/c08d9829b600230905265dfc8e5d0e4d9c3601c7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#37](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/37)) ([03f6afe](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/03f6afecd4bdcfda93af6a9fb2a36921e93ba61e))
+* **deps:** update aws-sdk-go-v2 monorepo ([#39](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/39)) ([702658f](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/702658fd170a404e7418b9eaf201414394c0fa6c))
+* **deps:** update aws-sdk-go-v2 monorepo ([#41](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/41)) ([c558116](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/c558116a59bdf5919a32ed445b3330123c38226f))
+* **deps:** update aws-sdk-go-v2 monorepo ([#44](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/44)) ([3668845](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/36688450645615f5f8329f626e6fa4d0f81a74c1))
+* **deps:** update aws-sdk-go-v2 monorepo ([#46](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/46)) ([bd1edf2](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/bd1edf23b4182402b46f1ffa9f8c082c2c41a2b1))
+* **deps:** update aws-sdk-go-v2 monorepo ([#47](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/47)) ([8b6482e](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/8b6482e5b1ffd882bd0fa1e061952809af3e6020))
+* **deps:** update aws-sdk-go-v2 monorepo ([#48](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/48)) ([8d786f2](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/8d786f2d49cabd15d2ed497d07beceaa362b1d93))
+* **deps:** update module github.com/aws/aws-sdk-go-v2/config to v1.33.26 ([#43](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/43)) ([2af099a](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/2af099ac2dd502b90f8511678ffe82054ef85164))
+* **deps:** update security fixes (gomod) [security] ([#42](https://github.com/compliance-framework/plugin-aws-cloudfront/issues/42)) ([a8d3709](https://github.com/compliance-framework/plugin-aws-cloudfront/commit/a8d370904d178f544578aed61824485a4939f925))
+
 ## [0.1.3](https://github.com/compliance-framework/plugin-aws-cloudfront/compare/v0.1.2...v0.1.3) (2026-12-02)
 
 
